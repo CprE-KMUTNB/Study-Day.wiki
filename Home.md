@@ -9,6 +9,8 @@ Welcome to the Study-Day wiki!
 2. Cloud for App Deployment
   > -Heroku
 
+![image](https://user-images.githubusercontent.com/109776783/184522217-ab37574e-2764-4762-ac33-e0c373663765.png)
+
 
 3. Development Framework
 > -Django
@@ -49,6 +51,15 @@ installation:
 
 -Library
 > Fullcalendar
+
+installation:
+เข้าเว็บไซต์ FullCalendar แล้วเลือก the simplest way..
+![image](https://user-images.githubusercontent.com/109776783/184522140-98068ede-7799-49ac-95f3-9f35a22374a0.png)
+เลือกใช้คำสั่ง npm
+![image](https://user-images.githubusercontent.com/109776783/184522151-e304bbba-8f16-4748-9194-47dbb082636c.png)
+เปิด cmd ของ project folder แล้วใส่ npm install fullcalendar
+![image](https://user-images.githubusercontent.com/109776783/184522162-5f64f509-a720-4b32-a04c-b7bb82603e64.png)
+ 
 ***
 
 
