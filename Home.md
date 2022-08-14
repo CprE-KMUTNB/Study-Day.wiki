@@ -32,6 +32,7 @@ installation:
 installation:
 ไปที่ website ของ Node.js แล้วเลือก version ที่จะ download
 ![image](https://user-images.githubusercontent.com/109776783/184521746-d03fd8f9-50b1-4733-af62-4919c608bd5c.png)
+
 หลังจากโหลดเสร็จ ให้เปิดหน้าต่าง install กด next ไปเรื่อยๆจนเสร็จ
 ![image](https://user-images.githubusercontent.com/109776783/184521806-95c37be3-1da6-4f46-9915-6e1da0692c47.png)
 ***
