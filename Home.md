@@ -1,12 +1,13 @@
 Welcome to the Study-Day wiki!
-1. Source Code Repositorry
+1. Source Code Repository
   > -Github
 
   > -Git
 ***
 
 
-2. Cloud for App Deployment 
+2. Cloud for App Deployment
+  > -Heroku
 
 
 3. Development Framework
